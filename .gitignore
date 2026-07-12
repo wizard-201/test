@@ -39,3 +39,10 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# temp files
+tmpinit/
+_temp_init/
+.aicoding-chat-workspace
+AGENTS.md
+CLAUDE.md

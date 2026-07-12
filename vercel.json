@@ -1,0 +1,9 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": "nextjs",
+  "regions": ["hnd1"],
+  "env": {
+    "FINNHUB_API_KEY": "@finnhub-api-key",
+    "HUGGINGFACE_API_TOKEN": "@huggingface-api-token"
+  }
+}
